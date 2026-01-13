@@ -1,0 +1,9 @@
+
+{
+  "name": "MedFinder - Smart Pharmacy Locator",
+  "description": "A clean, professional pharmacy locator helping patients find medicines, compare prices, and upload prescriptions to nearby pharmacies.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
